@@ -1,28 +1,176 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
-    <title>Meu primeiro programa</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Minha Jornada na Programação</title>
+
+    <style>
+
+        /* CONFIGURAÇÕES GERAIS */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #0b1120;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+        }
+
+        /* CABEÇALHO */
+
+        header {
+            padding: 25px 8%;
+            border-bottom: 1px solid #26334d;
+        }
+
+        header h2 {
+            color: #60a5fa;
+            font-size: 22px;
+        }
+
+        /* CONTEÚDO PRINCIPAL */
+
+        main {
+            max-width: 1000px;
+            margin: 80px auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .destaque {
+            color: #60a5fa;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .descricao {
+            color: #aab6ca;
+            font-size: 17px;
+            line-height: 1.7;
+            margin-bottom: 35px;
+        }
+
+        /* CARTÃO */
+
+        .cartao {
+            background-color: #151f33;
+            border: 1px solid #263b5e;
+            border-radius: 16px;
+            padding: 30px;
+            margin: 30px auto;
+            max-width: 600px;
+        }
+
+        .cartao h2 {
+            color: #60a5fa;
+            margin-bottom: 20px;
+        }
+
+        /* LISTA DE LINGUAGENS */
+
+        .linguagens {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            list-style: none;
+        }
+
+        .linguagens li {
+            background-color: #243653;
+            padding: 12px 20px;
+            border-radius: 8px;
+            color: #bfdbfe;
+        }
+
+        /* BOTÃO */
+
+        button {
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            padding: 14px 28px;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #3b82f6;
+        }
+
+        /* RODAPÉ */
+
+        footer {
+            text-align: center;
+            color: #718096;
+            padding: 30px;
+            font-size: 13px;
+        }
+
+    </style>
 </head>
 
 <body>
 
-    <h1>Olá, mundo!</h1>
+    <header>
+        <h2>BRUNA.DEV</h2>
+    </header>
 
-    <h2>Minha jornada na programação</h2>
+    <main>
 
-    <p>Meu nome é Bruna.</p>
+        <p class="destaque">MINHA PRIMEIRA EXPERIÊNCIA COM PROGRAMAÇÃO</p>
 
-    <p>Estou aprendendo a programar do zero!</p>
+        <h1>Olá, mundo! 👋</h1>
 
-    <h2>Linguagens que quero aprender:</h2>
+        <p class="descricao">
+            Meu nome é Bruna e estou começando minha jornada
+            no desenvolvimento de software.
+            Aqui vou registrar tudo o que estou aprendendo!
+        </p>
 
-    <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-    </ul>
+        <div class="cartao">
+
+            <h2>Minha jornada na programação</h2>
+
+            <p class="descricao">
+                Estou aprendendo a desenvolver páginas,
+                criar funcionalidades e construir aplicativos.
+            </p>
+
+            <h2>Linguagens que quero aprender</h2>
+
+            <ul class="linguagens">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+
+        </div>
+
+        <button onclick="alert('Minha jornada na programação começou!')">
+            Minha jornada começa aqui
+        </button>
+
+    </main>
+
+    <footer>
+        Desenvolvido por Bruna | Meu primeiro projeto
+    </footer>
 
 </body>
 </html>
